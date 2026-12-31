@@ -1,0 +1,27 @@
+:root { color-scheme: light; }
+body {
+  margin: 0;
+  background: #F4EAD6;
+  color: #2B2118;
+  font-family: Georgia, "Iowan Old Style", Palatino, "Times New Roman", serif;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1, h2 { font-weight: 600; }
+h1 { font-size: 2rem; margin-bottom: 0.25rem; }
+h2 { font-size: 1.2rem; margin-top: 1.8rem; color: #8A5A12; }
+p, li { line-height: 1.55; }
+a { color: #8A5A12; }
+.kicker {
+  letter-spacing: 0.12em;
+  font-size: 0.75rem;
+  color: #8A5A12;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 700;
+}
+.card {
+  background: #FFFBF2;
+  border: 1px solid rgba(138, 90, 18, 0.25);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+}
+nav { margin-top: 2rem; }
